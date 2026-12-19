@@ -10,7 +10,7 @@ let package = Package(
         .library(name: "TreeSitterLogrotate", targets: ["TreeSitterLogrotate"]),
     ],
     dependencies: [
-        .package(url: "https://github.com/tree-sitter/swift-tree-sitter", from: "0.25.0"),
+        .package(url: "https://github.com/tree-sitter/swift-tree-sitter", from: "0.10.0"),
     ],
     targets: [
         .target(
