@@ -26,7 +26,7 @@ jobs:
         with:
           persist-credentials: false
       - name: Fuzz with the upstream action
-        uses: tree-sitter/fuzz-action@6a1dcff00aefd038ba418bd63732a9add4901266 # v4
+        uses: tree-sitter/fuzz-action@2a1e132979dc646ca4ff86df13e96ff91fc9338b # v4
         with:
           max-time: ${{ github.event_name == 'pull_request' && 120 || 600 }}
 
@@ -39,7 +39,7 @@ jobs:
         with:
           persist-credentials: false
       - name: Set up Node.js
-        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v6.0.0
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v6.0.0
         with:
           node-version: 24.19.0
           cache: npm
